@@ -24,7 +24,7 @@ The is webpage utilizes software engineering frameworks and templates such as:
 
 The front page for any new user will give a brief message on what they can do, with links to the landing, search, and login or registration page. Clicking on the center logo will direct you to the organization home page, this webpage, you are currently at.
 ### Landing Page
-![](doc/landing-page-mockup-m1.webp)
+![](doc/landing-page-m2.png)
 Immediately any visitor, login in or otherwise will be able to search, view and analyze cloud data, which will be referred  to as territories. To bookmark, perform comparative analysis, and create new territories, visitors must be logged in. 
 
 ### Registration
