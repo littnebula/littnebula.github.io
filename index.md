@@ -1,4 +1,5 @@
 # LittNebula
+[![ci-nextjs-application-template](https://github.com/littnebula/littnebulaapp/actions/workflows/ci.yml/badge.svg)](https://github.com/littnebula/littnebulaapp/actions/workflows/ci.yml)
 
 ## Table of contents
 * [Overview](#overview)
