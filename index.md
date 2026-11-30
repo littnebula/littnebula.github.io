@@ -128,6 +128,7 @@ Join tables will be used for tracking bookmarked WordClouds and recently viewed 
 * 2026-11-12 : Database Migrated and interacting with Vercel Deployed Webpage
 * 2026-11-14 : Users interactions with database, Creating, Editing, and Deleting entries are implemented
 * 2026-11-17 : Milestone 1 Project tasks completed and merged to main branch
+* 2026-11-26 : Collection analysis features implemented into Web App
 * 2026-11-29 : Milestone 2 Project tasks completed and merged to main branch
 
 
@@ -145,10 +146,16 @@ LittNebula is deployed on Vercel and can be accessed here:
 ### Milestone 1 (M1)
 
 Our [M1 Project page](https://github.com/orgs/littnebula/projects/2) shows all issues created and completed with full time estimations.
+* Basic mockup pages for home page, user profile, viewing, creating and editing word clouds, search, and admin dashboard
+* Users can create, modify, and share word clouds
+* Users can comment on, bookmark, and view wordclouds other users have made 
 
 ### Milestone 2 (M2)
 
-Our [M2 Project page](https://github.com/orgs/littnebula/projects/4) shows the all issues created and completed with full time estimations.
+Our [M2 Project page](https://github.com/orgs/littnebula/projects/4) shows all issues created and completed with full time estimations.
+* Word Clouds can be analyzed and grouped together in Collections
+* Updated styles for Word cloud viewing links and searching
+* Included Legal Notice / Disclaimer for use of Web App
 
 ### Milestone 3 (M3)
 Our [M3 Project page](https://github.com/orgs/littnebula/projects/5) shows the current issues planned for the third milestone.
@@ -158,7 +165,7 @@ Our [M3 Project page](https://github.com/orgs/littnebula/projects/5) shows the c
 There are a number of simple enhancements you can make to the system to become better acquainted with the codebase:
 * Allow users to upload their own profile picture
 * Assigning a thumbnail to each Territory
-* Expand the comparison feature to allow for more than 2 territories.
+* Expand the Analysis features for wordclouds to map word relations between multiple word clouds
 * For each word in the Word cloud visualization, make the word into a link that opens a dictionary definition page or a custom link defined by the owner
 * Expand the text file text extractor to allow for other text documents like docx, pdf, or code file like jsx or tsx.
 * Create a more robust search engine that can still give results for key words, or tags that are slightly misspelled. 
