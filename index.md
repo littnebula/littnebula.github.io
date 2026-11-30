@@ -28,33 +28,41 @@ The front page for any new user will give a brief message on what they can do, w
 Immediately any visitor, login in or otherwise will be able to search, view and analyze cloud data, which will be referred  to as territories. To bookmark, perform comparative analysis, and create new territories, visitors must be logged in. 
 
 ### Registration
-![](doc/register-page-mockup-m1.webp)
+![](doc/register-m2.png)
 On the registration page, new users will be asked to supply their email address and a password for authentication.
 
 ### User Homepage
-![](doc/dashboard-page-mockup-m1.webp)
-Upon successfully logging in users will be met with their curated dashboard which will display the territories they have created, have editing privileges to, have bookmarked for easy access and a list of their most recent territories interacted with.
+![](doc/dashboard-m2.png)
+Upon successfully logging in users will be met with their curated dashboard which will display the territories they have created, have editing privileges to, have bookmarked for easy access and a list of their most recent territories interacted with. Users are abel to create, display, and edit clusters to analyze two territories.
 
 ### Create New Territory
-![](doc/create-wordcloud-mockup-m1.webp)
-Plain text copies of the literary sources to be explored are allowed, Users can copy and paste text into a text area, which will be extracted and displayed in to the same input text area for users to review. Below the source text display, are options for the user to define such as the kind of language used in the source text, the the citations for each source text used, including links, tags for more better search results, a title and description of the word cloud data, and the visibility of the territory to other users on the webpage.
+![](doc/create-wordcloud-m2.png)
+Plain text copies of the literary sources to be explored are allowed, Users can copy and paste text into a text area, which will be extracted and displayed in to the same input text area for users to review. Below the source text display, are options for the user to define such as the kind of language used in the source text, the the citations for each source text used, including links, tags for more better search results, a title and description of the word cloud data, and the visibility of the territory to other users on the webpage. 
 
 ### Edit Territory
-![](doc/edit-wordcloud-mockup-m1.webp)
+![](doc/edit-wordcloud-m2.png)
 After creating the word cloud data, users are directed to the edit page of that word cloud data, where they can immediately see every unique word that was found, the number of times each one shows up, and options for excluding words, merging word frequencies for similar words, and modifying other aspects of the territory.
 
+### Create New Cluster
+![](doc/create-cluster-m2.png)
+Users are able choose available word cloud territories to view in a cluster for analyzing.
+
+### View Cluster
+![](doc/analyze-cluster-m2.png)
+After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. Similarities and differences of both territories are displayed.
+
 ### View Profiles
-![](doc/viewprofiles-page-mockup-m1.webp)
+![](doc/viewprofiles-page-m2.png)
 Registered users will be able to view current profiles that are registered in the database. They will be able to view others profiles and their associated public word clouds.
 
 ### Searching
-![](doc/search2-page-mockup-m1.webp)
+![](doc/search-wordclouds-m2.png)
 For searching for the specific territories, users can input key words in titles, or for specific topics, filtering all public territories by their tags. 
-![](doc/search-page-mockup-m1.webp)
+![](doc/search-profiles-m2.png)
 They can also search for other users registered in the database. For private territories, users can only access those via their bookmarks or by accessing the direct links shared by the owners of those territories.
 
 ### Admin
-![](doc/admin-page-mockup-m1.webp)
+![](doc/admin-page-m2.png)
 Admins are able to view all registered users and created word clouds within the database. They will also be able to edit and remove wordclouds.
 
 
@@ -119,6 +127,7 @@ Join tables will be used for tracking bookmarked WordClouds and recently viewed 
 * 2026-11-12 : Database Migrated and interacting with Vercel Deployed Webpage
 * 2026-11-14 : Users interactions with database, Creating, Editing, and Deleting entries are implemented
 * 2026-11-17 : Milestone 1 Project tasks completed and merged to main branch
+* 2026-11-29 : Milestone 2 Project tasks completed and merged to main branch
 
 
 ## Continuous Integration
@@ -138,7 +147,10 @@ Our [M1 Project page](https://github.com/orgs/littnebula/projects/2) shows all i
 
 ### Milestone 2 (M2)
 
-Our [M2 Project page](https://github.com/orgs/littnebula/projects/4) shows the current issues planned for the second milestone.
+Our [M2 Project page](https://github.com/orgs/littnebula/projects/4) shows the all issues created and completed with full time estimations.
+
+### Milestone 3 (M3)
+Our [M3 Project page](https://github.com/orgs/littnebula/projects/5) shows the current issues planned for the third milestone.
 
 ## Example Enhancements
 
