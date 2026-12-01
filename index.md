@@ -118,9 +118,9 @@ See the [template documentation](http://ics-software-engineering.github.io/nextj
 Following the Steps above to setup the project on your local device,
 For deploying this project to Vercel, Ensure that you have
 
-1) Created a Vercel account,
-2) A Prisma database created that is affiliated with that Vercel account
-3) Installed vercel to your project, install globally for multiple projects that use vercel
+* Created a Vercel account
+* A Prisma database created that is affiliated with that Vercel account
+* Installed vercel to your project, install globally for multiple projects that use vercel
 
 ```
 $ npm i -g vercel
