@@ -121,6 +121,7 @@ For deploying this project to Vercel, Ensure that you have
 1) Created a Vercel account,
 2) A Prisma database created that is affiliated with that Vercel account
 3) Installed vercel to your project, install globally for multiple projects that use vercel
+
 ```
 $ npm i -g vercel
 ```
