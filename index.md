@@ -72,8 +72,8 @@ Admins are able to view all registered users and created word clouds within the 
 We are interested in your experience using LittNebula! If you would like, please take a couple of minutes to email us at LitteraNebulaTeam@gmail.com, telling us about any issues, suggestion for improvements or other comments on your use of the site and how we can improve the site to enhance that experience.
 
 ## Developer Guide
-![](doc/developer-guide.webp)
-## Installation
+
+### Installation
 
 1. **Install PostgreSQL** and create a database for your app:
 	```bash
@@ -114,7 +114,7 @@ The app will be available at [http://localhost:3000](http://localhost:3000).
 
 See the [template documentation](http://ics-software-engineering.github.io/nextjs-application-template/) for more details and walkthroughs.
 
-## Deployment
+### Deployment
 Following the Steps above to setup the project on your local device,
 For deploying this project to Vercel, Ensure that you have
 
@@ -170,11 +170,20 @@ Users must have a unique email and a corresponding password for authentication.
 Each user will have collections of unique wordcloud ids to denote which wordclouds they own, have editing priviliges to, or have bookmarked for review.
 
 New users can create Wordclouds
-Each Wordcloud will contain a dictionary of unqie words and the the amount of times they appear in the given source text, the total number of words in those source text, the language used, citations for each text used to generate the word cloud, a title and description describing what the wordcloud is about, tags for more detailed search results, and a collection of comments by users. 
+Each Wordcloud will contain a dictionary of unique words and the amount of times they appear in the given source text, the total number of words in those source text, the language used, citations for each text used to generate the word cloud, a title and description describing what the wordcloud is about, tags for more detailed search results, and a collection of comments by users. 
 
-All wordclouds and comments will have a unique Id and an owner property that will be used to show who created them and who has access to modify or delete them.
+All wordclouds and comments will have a unique Id, an owner string, and an editors string array property that will be used to show who created them and who has access to modify or delete them.
 
 Join tables will be used for tracking bookmarked WordClouds and recently viewed WordClouds for each user
+
+For both Users and Wordclouds, a customizable display color and icon are modifiable by the user at any time (Currently only wordclouds are mutable, users will have a separate pop menu in future updates)
+
+For Advance operations and research into word clouds of large swaths of text, users can create Collections of wordclouds called clusters, where wordclouds can be compared against the aggregate data, analysing where specific words are concentrated or shared between different territories. Individual words can be focused on in a separate panel to observe how their frequencies change between each territory.
+
+Comments are available in both Territories (WordClouds) and Clusters (Collections) for users to give feedback and ask questions.
+
+(Reports have not been implemented as of Milestone 2)
+Reports will be available to user to help notify admins of specific users, wordclouds, or clusters that violate the use policy of the web app. Admins can make their own reports. Reports document the context, reason, users or posts involved, and the actions admins have or have not taken so far. Abuse of the report system is also subject to reporting, conducted by Administrators of LittNebula.
 
 ## Development History
 * 2026-11-05 : Create development document for initial planning of project execution. 
