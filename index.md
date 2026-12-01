@@ -127,15 +127,11 @@ $ npm i -g vercel
 ```
 
 1. **Vercel Project Setup**
-Create a new project in your Vercel dashboard and connect your own github repository where the project files are located to that Vercel project.
-
-Link the online database to your Vercel project if not already done.
-In your local environment, install vercel and run 
+Create a new project in your Vercel dashboard and connect your own github repository where the project files are located to that Vercel project. Link the online database to your Vercel project if not already done.
+In your local environment, install vercel and run the command below in the project directory.
 ```
 $ vercel link
 ```
-in the project directory.
-
 2. **Connecting to Online Database**
 Retrieve your vercel database environment variables using the command 
 ```
