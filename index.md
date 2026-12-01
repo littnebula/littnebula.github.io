@@ -73,13 +73,59 @@ We are interested in your experience using LittNebula! If you would like, please
 
 ## Developer Guide
 ![](doc/developer-guide.webp)
+## Installation
 
+1. **Install PostgreSQL** and create a database for your app:
+	```bash
+	createdb littnebuladb
+	```
+
+2. **Clone this template** (or use the "Use this template" button on GitHub to create your own repo).
+
+3. **Install dependencies:**
+	```bash
+	npm install
+	```
+
+4. **Create your .env file:**
+	- Copy `sample.env` to `.env` and update the `DATABASE_URL` to match your PostgreSQL setup.
+
+5. **Run database migrations:**
+	```bash
+	npx prisma migrate dev
+	```
+
+6. **Generate Prisma client:**
+	```bash
+	npx prisma generate
+	```
+
+7. **Seed the database:**
+	```bash
+	npm run seed
+	```
+
+8. **Start the development server:**
+	```bash
+	npm run dev
+	```
+
+The app will be available at [http://localhost:3000](http://localhost:3000).
+
+See the [template documentation](http://ics-software-engineering.github.io/nextjs-application-template/) for more details and walkthroughs.
+
+## Deployment
 Following the Steps above to setup the project on your local device,
 For deploying this project to Vercel, Ensure that you have
 
 1) Created a Vercel account,
-2) have a Prisma database created affiliated with that Vercel account
+2) A Prisma database created that is affiliated with that Vercel account
+3) Installed vercel to your project, install globally for multiple projects that use vercel
+```
+$ npm i -g vercel
+```
 
+1. **Vercel Project Setup**
 Create a new project in your Vercel dashboard and connect your own github repository where the project files are located to that Vercel project.
 
 Link the online database to your Vercel project if not already done.
@@ -89,7 +135,8 @@ $ vercel link
 ```
 in the project directory.
 
-Finally, retrieve your vercel database environment variables using the command 
+2. **Connecting to Online Database**
+Retrieve your vercel database environment variables using the command 
 ```
 $ vercel env pull
 ```
@@ -97,12 +144,14 @@ Ensure that the project database schema is pushed to the online database using
 ```
 $ npx prisma db push
 ```
-
+3. **Seeding Online Database**
 Proceed to seed your database with 
 ```
 $ npx prisma db seed
 ```
-and check from your Vercel dashboard for a successful database update. If database contains new users, the project has been successfully deployed.
+and check from your Vercel dashboard for a successful database update. 
+If database contains new users, the project has been successfully deployed.
+Verify by logging into one of the default users: john@foo.com or admin@foo.com
 
 ### Application Design
 
@@ -110,9 +159,14 @@ LittNebula is based upon [Nextjs-Application-Template](https://ics-software-engi
 
 ### Data model
 
-LittNebula utilizes 3 distinct primary collections (Users, Wordclouds, and Comments)
+LittNebula utilizes the 5 primary models: 
+* Users 
+* Wordclouds
+* Collections
+* Comments 
+* Reports
 
-Users mush a unique email and a corresponding password for authentication. 
+Users must have a unique email and a corresponding password for authentication. 
 Each user will have collections of unique wordcloud ids to denote which wordclouds they own, have editing priviliges to, or have bookmarked for review.
 
 New users can create Wordclouds
