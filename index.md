@@ -45,7 +45,7 @@ Plain text copies of the literary sources to be explored are allowed, Users can 
 After creating the word cloud data, users are directed to the edit page of that word cloud data, where they can immediately see every unique word that was found, the number of times each one shows up, and options for excluding words, merging word frequencies for similar words, and modifying other aspects of the territory.
 
 ### View Territory
-![](doc/viewterritorym3m3.png)
+![](doc/viewterritorym3.png)
 After creating a territory, users will be able to view their word cloud and analyze their word cloud with a variety of charts and graphs.
 
 ### Create New Cluster
