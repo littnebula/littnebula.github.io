@@ -49,9 +49,9 @@ After creating the word cloud data, users are directed to the edit page of that 
 After creating a territory, users will be able to view their word cloud and analyze their word cloud with a variety of charts and graphs.
 
 ### Create New Cluster
-Users are able choose available word cloud territories to view in a cluster for analyzing.Users are able to add batch .txt files to upload.
 ![](doc/createclusterm3.png)
 ![](doc/addmanym3.png)
+Users are able choose available word cloud territories to view in a cluster for analyzing.Users are able to add batch .txt files to upload.
 
 ### View Cluster
 ![](doc/viewclusterpagem3.png)
