@@ -14,7 +14,10 @@
 * [Contact Us](#contact-us)
 
 ## Overview
-A hub where users can upload text, to be generated into word cloud data (word frequency dictionaries) that can be displayed as a visual cluster of words or an organized list, with tools for sharing, collaboration, research, and analysis. Word cloud data provides an analysis of both individual and collective thoughts from authors of a specific time period or culture, comparing the frequency of words and ideas used in different bodies of text and showing how they may change over time. LittNebula is a name inspired by the power of language and paying homage to ancient latin, one of the origins of the most widely spoken language in the world, where “Litt” is a shorthand for littera, meaning Literature and “Nebula”, meaning cloud. The modern concept of nebulas relating to space and astronomy invokes the same feeling of grandeur and depth that the research enabled by word clouds. Reinforcing this connection, the LittNebula utilizes a theme reminiscent of cosmology and astrological bodies in its color scheme, symbols, and terminology. Our organization can be found [here](https://github.com/littnebula).
+A hub where users can upload text, to be generated into word cloud data (word frequency dictionaries) that can be displayed as a visual cluster of words or an organized list, with tools for sharing, collaboration, research, and analysis. Word cloud data provides an analysis of both individual and collective thoughts from authors of a specific time period or culture, comparing the frequency of words and ideas used in different bodies of text and showing how they may change over time. LittNebula is a name inspired by the power of language and paying homage to ancient latin, one of the origins of the most widely spoken language in the world, where “Litt” is a shorthand for littera, meaning Literature and “Nebula”, meaning cloud. The modern concept of nebulas relating to space and astronomy invokes the same feeling of grandeur and depth that the research enabled by word clouds. Reinforcing this connection, the LittNebula utilizes a theme reminiscent of cosmology and astrological bodies in its color scheme, symbols, and terminology. 
+For quick qualitative analyses, Territories, which contain the word frequency data of a given source text, will have analytical data derived from a series of calculations of averages, ratios and percentages based on the types of words, their respective frequency ranges and overall distributions of the words across the text. Territories will have a corrseponding "Astra" or Star that is generated from the analytics calculated, to be used for easy visual identification and comparison. In space, when floating dust and debris collects into a cohesive, distinct mass, it is often labeled as a Nebula, and when those Nebulas consolidate that mass into a single point, they form a Star. In LittNebula, it is these "Astrus" formed by these "Nebulas" of dust and fragments that drive our capacity to research and compare human Literature.  
+
+Our organization can be found [here](https://github.com/littnebula).
 
 The is webpage utilizes software engineering frameworks and templates such as:
 * [React](https://reactjs.org/) for component-based UI implementation and routing.
@@ -34,30 +37,30 @@ On the registration page, new users will be asked to supply their email address 
 
 ### User Homepage
 ![](doc/dashboardm3.png)
-Upon successfully logging in users will be met with their curated dashboard which will display the territories they have created, have editing privileges to, have bookmarked for easy access and a list of their most recent territories interacted with. Users are abel to create, display, and edit clusters to analyze two territories.
+Upon successfully logging in users will be met with their curated dashboard which will display the territories they have created, have editing privileges to, have bookmarked for easy access and a list of their most recent territories interacted with. Users are able to create, display, and edit clusters to analyze two or more territories.
 
 ### Create New Territory
 ![](doc/createwordcloudm3.png)
-Plain text copies of the literary sources to be explored are allowed, Users can copy and paste text into a text area, which will be extracted and displayed in to the same input text area for users to review. Below the source text display, are options for the user to define such as the kind of language used in the source text, the the citations for each source text used, including links, tags for more better search results, a title and description of the word cloud data, and the visibility of the territory to other users on the webpage. 
+Plain text copies of the literary sources to be explored are allowed, Users can copy and paste text into a text area, which will be extracted and displayed in to the same input text area for users to review. Below the source text display, are options for the user to define such as the kind of language used in the source text, the the citations for each source text used, including links, tags for more better search results, a title and description of the word cloud data, and the visibility of the territory to other users on the webpage. For cosmetic options to better differentiate Territories, users can modify the main color and icon that will be displayed alongside the Word Cloud.
 
 ### Edit Territory
 ![](doc/editwordcloudm3.png)
-After creating the word cloud data, users are directed to the edit page of that word cloud data, where they can immediately see every unique word that was found, the number of times each one shows up, and options for excluding words, merging word frequencies for similar words, and modifying other aspects of the territory.
+After creating the word cloud data, users are directed to the edit page of that word cloud data, where they can immediately see every unique word that was found, the number of times each one shows up, and options for excluding words, merging word frequencies for similar words, and modifying other aspects of the territory. Users may also change the language of a Territory however, this will only change the Language displayed not how the words are parsed from a given source, doing so requires creating a new Territory with the same text. 
 
 ### View Territory
 ![](doc/viewterritorym3.png)
-After creating a territory, users will be able to view their word cloud and analyze their word cloud with a variety of charts and graphs.
+After creating a territory, users will be able to view their word cloud and analyze their word cloud with a variety of charts and graphs. Public Territories can be viewed and searched by all visitors, Restricted Territories can only be viewed by those with a direct link to the examination page, and Private Territories can only be accessed by the creator and assigned editors.
 
 ### Create New Cluster
 ![](doc/createclusterm3.png)
 ![](doc/addmanym3.png)
-Users are able choose available word cloud territories to view in a cluster for analyzing.Users are able to add batch .txt files to upload.
+Users are able choose available word cloud territories to view in a cluster for analyzing, with options restricted to only the word clouds they have created or have bookmarked. Users are also able to add Territories in batch .txt file uploads, with the option to instantly collect them into a new cluster.
 
 ### View Cluster
 ![](doc/viewclusterpagem3.png)
 ![](doc/clusterwebm3.png)
 ![](doc/clustertrendm3.png)
-After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. In depth analysis using charts and graphs are available to view along with word lists, descriptions, and comments.
+After creating a cluster, users will be able to view word cloud territories in an overview, web, split, or trending display for analysis. In depth analysis using charts and graphs are available to view along with word lists, descriptions, and comments. Overview provides the wordcloud and astra generated from merging the Territories into one. Web highlights the relative frequencies of the words in each Territory's word cloud and any words that are shared through edges connecting the same words. Split view gives users the option to quickly compare each Territory's scale and Astra. Trending is a more focused word sharing analysis for tracking the counts of each word in the Trending set, throughout all territories.
 
 ### View Profiles
 ![](doc/viewprofilepagem3.png)
@@ -82,10 +85,15 @@ Once a ban report has been submitted by an admin, they must go through the repor
 
 ### Legal Disclaimer
 ![](doc/legaldisclaimerm3.png)
+A Legal notice that protects the faculty of LittNebula from liability in cases of copyright infringment and outlines courses of action that will be taken when an infringment has been exposed to the team. 
 
 ## Community Feedback
-
 We are interested in your experience using LittNebula! If you would like, please take a couple of minutes to email us at LitteraNebulaTeam@gmail.com, telling us about any issues, suggestion for improvements or other comments on your use of the site and how we can improve the site to enhance that experience.
+
+Throughout the development of LittNebula input from students hailing from a variety of fields such as law, chemistry, medicine, and art have provided feedback that has been integral to look, feel, and utility of LittNebula. Early on in the project, the LittNebula Team was unsure of how to expand the use of the "Word Cloud" concept to enable better qualitative research, due to personal disinterest in the topic, however this sentiment was shared by many students of UH Manoa who experienced the web application in its infancy, stating, "I honestly woruld never use this outside of like... maybe on old essays just to see what it would look like", or " I could probably use this with like lawsuit or court case to see what words stood out but that stuff is kinda not that usedul you know?" From these responses, LittNebula realized that to make the webpage better, they should not restrict themselves to only useing word clouds to display data, instead they devised new ways to operate on that same word frequency model, reshaping it into various charts, tangled word webs, scatter plots, and condensing all that new information into a single 5 point polygonal representation of the "character" of the given word Cloud, known as an Astra. Using this Astra, vast swaths of text could be condense into simple visual models that could be easily compared and analyzed. 
+
+More feedback included the redesign of certain ui elements and styles for how items are listed to cater to mobile users. Though much of the ui has been revamped to enable a smoother experience for mobile users, there still remain a handful of pages that are restricted to the desktop view.
+
 
 ## Developer Guide
 
@@ -195,7 +203,6 @@ For Advance operations and research into word clouds of large swaths of text, us
 
 Comments are available in both Territories (WordClouds) and Clusters (Collections) for users to give feedback and ask questions.
 
-(Reports have not been implemented as of Milestone 2)
 Reports will be available to user to help notify admins of specific users, wordclouds, or clusters that violate the use policy of the web app. Admins can make their own reports. Reports document the context, reason, users or posts involved, and the actions admins have or have not taken so far. Abuse of the report system is also subject to reporting, conducted by Administrators of LittNebula.
 
 ## Development History
@@ -206,6 +213,9 @@ Reports will be available to user to help notify admins of specific users, wordc
 * 2026-11-17 : Milestone 1 Project tasks completed and merged to main branch
 * 2026-11-26 : Collection analysis features implemented into Web App
 * 2026-11-29 : Milestone 2 Project tasks completed and merged to main branch
+* 2026-12-06 : Added Major Overhaul of Territory and Cluster Analysis features
+* 2026-12-11 : Finalized Reporting System
+* 2026-12-12 : Milestone 3 Project tasks completed and merged to main branch
 
 
 ## Continuous Integration
@@ -235,18 +245,25 @@ Our [M2 Project page](https://github.com/orgs/littnebula/projects/4) shows all i
 
 ### Milestone 3 (M3)
 Our [M3 Project page](https://github.com/orgs/littnebula/projects/5) shows the current issues planned for the third milestone.
+* Word Clouds provide more indepth analytics data for users to review
+* Word Clouds and Clusters generate a single Astra that represents the overall "character" of a given work or seires of works, through 5 key aspects (Focus, Variety, Complexity, Mass, and Sampling)
+* Clusters Display shared words and relative word frequencies in a web of bubbles corresponding to each entry in a word cloud
+* Clusters can compare the Astra configurations of each Territory in the split view panel
+* Most Buttons and UI now use custom styles, rather than default bootstrap classes
+* Landing Page and Search now use up more space to display more Word clouds and items in the given screen dimensions
+* Reporting System implemented to enable admins the ability to ban users
 
 ## Example Enhancements
 
 There are a number of simple enhancements you can make to the system to become better acquainted with the codebase:
 * Allow users to upload their own profile picture
-* Assigning a thumbnail to each Territory
-* Expand the Analysis features for wordclouds to map word relations between multiple word clouds
-* For each word in the Word cloud visualization, make the word into a link that opens a dictionary definition page or a custom link defined by the owner
-* Expand the text file text extractor to allow for other text documents like docx, pdf, or code file like jsx or tsx.
-* Create a more robust search engine that can still give results for key words, or tags that are slightly misspelled. 
-* Allow for key words entered in the search bar to be examined in descriptions, citations, and editors list. Or search explicitly for word clouds owned by a specific user.
-* Update word extraction algorithm to work with more languages
+* Assigning a thumbnail to each Territory rather than an icon, and a preview of the word cloud when cursor is hovering over a link to view it
+* Expand the Analysis features for wordclouds to allow for sorting Territories, displaying more analytics
+* Add new aspect of the Territories that deals withthe emotional valence of a given source text, calculated from the overall positive or negative emotional connotations associated with certain words.
+* Expand the source text input to allow files like docx, pdf, or code file like jsx or tsx, whose contents are extracted and pasted into the input box.
+* Create a more robust search engine that can still give results for key words, or tags that are slightly misspelled and allow the selection of mutliple tags at once. 
+* Optimize how data is stored and retrieved when loading relevant pages that display them, reducing load times to fractions of a second
+* Allowing users to bookmark wordclouds and clusters from the links instead of just the viewing pages.
 
 
 ## Contact Us
