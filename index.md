@@ -66,8 +66,8 @@ Registered users will be able to view current profiles that are registered in th
 All users can report a territory or cluster. Reports get sent to admins to review. 
 
 ### Searching
-For searching for the specific territories, users can input key words in titles, or for specific topics, filtering all public territories by their tags. 
 ![](doc/searchpagem3.png)
+For searching for the specific territories, users can input key words in titles, or for specific topics, filtering all public territories by their tags. 
 They can also search for other users registered in the database. For private territories, users can only access those via their bookmarks or by accessing the direct links shared by the owners of those territories.
 
 ### Admin
