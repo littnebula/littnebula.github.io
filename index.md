@@ -80,7 +80,7 @@ Admins are able to view all registered users and view their profiles within the 
 Admins can also view current active reports on a user and any past reports that have been resolved.
 Once a ban report has been submitted by an admin, they must go through the report and resolve it to fully implement the ban. Admins can enter comments at each step.
 
-### Admin
+### Legal Disclaimer
 ![](doc/legaldisclaimerm3.png)
 
 ## Community Feedback
