@@ -25,47 +25,59 @@ The is webpage utilizes software engineering frameworks and templates such as:
 
 The front page for any new user will give a brief message on what they can do, with links to the landing, search, and login or registration page. Clicking on the center logo will direct you to the organization home page, this webpage, you are currently at.
 ### Landing Page
-![](doc/landing-page-m2.png)
+![](doc/landingpagem3.png)
 Immediately any visitor, login in or otherwise will be able to search, view and analyze cloud data, which will be referred  to as territories. To bookmark, perform comparative analysis, and create new territories, visitors must be logged in. 
 
 ### Registration
-![](doc/register-m2.png)
+![](doc/registerm3.png)
 On the registration page, new users will be asked to supply their email address and a password for authentication.
 
 ### User Homepage
-![](doc/dashboard-m2.png)
+![](doc/dashboardm3.png)
 Upon successfully logging in users will be met with their curated dashboard which will display the territories they have created, have editing privileges to, have bookmarked for easy access and a list of their most recent territories interacted with. Users are abel to create, display, and edit clusters to analyze two territories.
 
 ### Create New Territory
-![](doc/create-wordcloud-m2.png)
+![](doc/createwordcloudm3.png)
 Plain text copies of the literary sources to be explored are allowed, Users can copy and paste text into a text area, which will be extracted and displayed in to the same input text area for users to review. Below the source text display, are options for the user to define such as the kind of language used in the source text, the the citations for each source text used, including links, tags for more better search results, a title and description of the word cloud data, and the visibility of the territory to other users on the webpage. 
 
 ### Edit Territory
-![](doc/edit-wordcloud-m2.png)
+![](doc/editwordcloudm3.png)
 After creating the word cloud data, users are directed to the edit page of that word cloud data, where they can immediately see every unique word that was found, the number of times each one shows up, and options for excluding words, merging word frequencies for similar words, and modifying other aspects of the territory.
 
+### View Territory
+![](doc/viewterritorym3m3.png)
+After creating a territory, users will be able to view their word cloud and analyze their word cloud with a variety of charts and graphs.
+
 ### Create New Cluster
-![](doc/create-cluster-m2.png)
+![](doc/createclusterm3.png)
 Users are able choose available word cloud territories to view in a cluster for analyzing.
+![](doc/addmanym3.png)
+Users are able to add batch .txt files to upload.
 
 ### View Cluster
-![](doc/analyze-cluster-m2.png)
-After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. Similarities and differences of both territories are displayed.
+![](doc/viewclusterpagem3.png)
+After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. In depth analysis using charts and graphs are available to view along with word lists, descriptions, and comments. 
 
 ### View Profiles
-![](doc/viewprofiles-page-m2.png)
+![](doc/viewprofilepagem3.png)
 Registered users will be able to view current profiles that are registered in the database. They will be able to view others profiles and their associated public word clouds.
 
+### Report
+![](doc/userreportm3.png)
+All users can report a territory or cluster. Reports get sent to admins to review. 
+
 ### Searching
-![](doc/search-wordclouds-m2.png)
 For searching for the specific territories, users can input key words in titles, or for specific topics, filtering all public territories by their tags. 
-![](doc/search-profiles-m2.png)
+![](doc/searchpagem3.png)
 They can also search for other users registered in the database. For private territories, users can only access those via their bookmarks or by accessing the direct links shared by the owners of those territories.
 
 ### Admin
-![](doc/admin-page-m2.png)
-Admins are able to view all registered users and created word clouds within the database. They will also be able to edit and remove wordclouds.
-
+![](doc/usermanagementm3.png)
+Admins are able to view all registered users and view their profiles within the database.
+![](doc/reportpagem3.png)
+Admins can also view current active reports on a user and any past reports that have been resolved. 
+![](doc/adminmanage3.png)
+Once a ban report has been submitted by an admin, they must go through the report and resolve it to fully implement the ban. Admins can enter comments at each step.
 
 ## Community Feedback
 
