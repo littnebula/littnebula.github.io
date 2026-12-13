@@ -55,7 +55,9 @@ Users are able choose available word cloud territories to view in a cluster for 
 
 ### View Cluster
 ![](doc/viewclusterpagem3.png)
-After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. In depth analysis using charts and graphs are available to view along with word lists, descriptions, and comments. 
+![](doc/clusterwebm3.png)
+![](doc/clustertrendm3.png)
+After creating a cluster, users will be able to view word cloud territories in a merged or split display for analysis. In depth analysis using charts and graphs are available to view along with word lists, descriptions, and comments.
 
 ### View Profiles
 ![](doc/viewprofilepagem3.png)
