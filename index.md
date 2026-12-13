@@ -72,10 +72,10 @@ They can also search for other users registered in the database. For private ter
 
 ### Admin
 ![](doc/usermanagementm3.png)
-Admins are able to view all registered users and view their profiles within the database.
 ![](doc/reportpagem3.png)
-Admins can also view current active reports on a user and any past reports that have been resolved. 
-![](doc/adminmanage3.png)
+![](doc/adminmanagem3.png)
+Admins are able to view all registered users and view their profiles within the database.
+Admins can also view current active reports on a user and any past reports that have been resolved.
 Once a ban report has been submitted by an admin, they must go through the report and resolve it to fully implement the ban. Admins can enter comments at each step.
 
 ## Community Feedback
